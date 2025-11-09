@@ -1,23 +1,55 @@
+import os
+
 import requests
 
 
-def check_publication_in_scopus(doi, api_key):
-    # Define the SCOPUS API URL
+SCOPUS_API_KEY = os.environ["SCOPUS_API_KEY"]
+
+
+class ScopusDoc:
+    def __init__(self, data: dict):
+        self.data = data
+
+    @property
+    def doi(self) -> str:
+        return self.data["prism:doi"]
+
+    @property
+    def scopus_id(self) -> str:
+        return self.data["dc:identifier"].split(":")[-1]
+
+    @property
+    def url(self) -> str:
+        return f"https://www.scopus.com/pages/publications/{self.scopus_id}"
+
+
+def get_by_doi(doi: str) -> ScopusDoc | None:
+    """
+    Fetch a Scopus document by its DOI using the Elsevier Scopus Search API.
+
+    Parameters:
+        doi (str): The DOI of the document to look up.
+
+    Returns:
+        ScopusDoc | None: A ScopusDoc instance if exactly one document
+        matches the DOI; otherwise None.
+
+    Raises:
+        RuntimeError: If the API request fails or returns a non‑200 status.
+    """
+
     url = f"https://api.elsevier.com/content/search/scopus?query=DOI({doi})"
 
-    # Set the headers, including the API key
-    headers = {"Accept": "application/json", "X-ELS-APIKey": api_key}
-
-    # Send the GET request to SCOPUS API
+    headers = {"Accept": "application/json", "X-ELS-APIKey": SCOPUS_API_KEY}
     response = requests.get(url, headers=headers)
 
-    # Check if the request was successful
     if response.status_code == 200:
         data = response.json()
-        if int(data["search-results"]["opensearch:totalResults"]) > 0:
-            return True  # Publication is in SCOPUS
+        if int(data["search-results"]["opensearch:totalResults"]) == 1:
+            entry =  ScopusDoc(data["search-results"]["entry"][0])
+            assert entry.doi.lower() == doi.lower()
+            return entry
         else:
-            return False  # Publication is not in SCOPUS
+            return None
     else:
-        # Handle errors
-        return f"Error: {response.status_code}, {response.text}"
+        raise RuntimeError(f"Error: {response.status_code}, {response.text}")

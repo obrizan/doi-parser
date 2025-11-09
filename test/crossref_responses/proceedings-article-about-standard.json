@@ -1,0 +1,203 @@
+{
+  "status": "ok",
+  "message-type": "work",
+  "message-version": "1.0.0",
+  "message": {
+    "indexed": {
+      "date-parts": [
+        [
+          2024,
+          9,
+          5
+        ]
+      ],
+      "date-time": "2024-09-05T00:54:08Z",
+      "timestamp": 1725497648858
+    },
+    "reference-count": 18,
+    "publisher": "IEEE",
+    "content-domain": {
+      "domain": [],
+      "crossmark-restriction": false
+    },
+    "short-container-title": [],
+    "DOI": "10.1109\/test.1993.470672",
+    "type": "proceedings-article",
+    "created": {
+      "date-parts": [
+        [
+          2002,
+          12,
+          30
+        ]
+      ],
+      "date-time": "2002-12-30T12:47:19Z",
+      "timestamp": 1041252439000
+    },
+    "page": "399-408",
+    "source": "Crossref",
+    "is-referenced-by-count": 2,
+    "title": [
+      "IEEE 1149 standards - Changing testing, silicon to systems"
+    ],
+    "prefix": "10.1109",
+    "author": [
+      {
+        "given": "R.E.",
+        "family": "Tulloss",
+        "sequence": "first",
+        "affiliation": []
+      }
+    ],
+    "member": "263",
+    "reference": [
+      {
+        "key": "ref10",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109\/6.119610"
+      },
+      {
+        "key": "ref11",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109\/TEST.1993.470682"
+      },
+      {
+        "journal-title": "Standard Module Test and Maintenance (MTM) Protocol",
+        "year": "1993",
+        "key": "ref12"
+      },
+      {
+        "journal-title": "Supplement to Standard Test Access Port and Boundary-Scan Architecture",
+        "year": "1992",
+        "key": "ref13"
+      },
+      {
+        "journal-title": "Supplement (B) to Standard Test Access Port and Boundary-Scan Architecture",
+        "year": "1993",
+        "key": "ref14"
+      },
+      {
+        "year": "0",
+        "key": "ref15"
+      },
+      {
+        "key": "ref16",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109\/ELECTR.1991.718269"
+      },
+      {
+        "key": "ref17",
+        "first-page": "xxiv+699",
+        "author": "tulloss",
+        "year": "1992",
+        "journal-title": "Multichip Modules"
+      },
+      {
+        "journal-title": "IEEE Standards 1993 Operations Manual",
+        "first-page": "vi+26",
+        "year": "1993",
+        "key": "ref18"
+      },
+      {
+        "journal-title": "IEEE P1149 2 Working Group Meeting Minutes 14-16 July 1993",
+        "year": "1993",
+        "author": "dervisoglu",
+        "key": "ref4"
+      },
+      {
+        "journal-title": "IEEE P1149 2 Working Group Meeting Minutes 4-5 March 1993",
+        "year": "1993",
+        "author": "dervisoglu",
+        "key": "ref3"
+      },
+      {
+        "journal-title": "Describing RUNBIST Within BSDL -Draft 2",
+        "year": "0",
+        "author": "jarwala",
+        "key": "ref6"
+      },
+      {
+        "journal-title": "IEEE Standard Test Access Port and Boundary-Scan Architecture",
+        "year": "1990",
+        "key": "ref5"
+      },
+      {
+        "key": "ref8",
+        "first-page": "xxii+372",
+        "author": "maunder",
+        "year": "1990",
+        "journal-title": "The Test Access Port and Boundary-Scan Architecture A Tutorial on IEEE Std 1149 1 and Its Applications"
+      },
+      {
+        "journal-title": "Discussion Meeting on the Relationship Between 1149 1 and P1149 2",
+        "year": "1992",
+        "author": "maunder",
+        "key": "ref7"
+      },
+      {
+        "journal-title": "Minutes of the P1149 4 Working Group Meeting",
+        "year": "1992",
+        "author": "dervisoglu",
+        "key": "ref2"
+      },
+      {
+        "journal-title": "Discussion Meeting on the Relationship Between 1149 1 and 1149 2",
+        "year": "1992",
+        "author": "dervisoglu",
+        "key": "ref1"
+      },
+      {
+        "key": "ref9",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007\/BF00134942"
+      }
+    ],
+    "event": {
+      "name": "IEEE International Test Conference - (ITC)",
+      "acronym": "TEST-93",
+      "location": "Baltimore, MD, USA"
+    },
+    "container-title": [
+      "Proceedings of IEEE International Test Conference - (ITC)"
+    ],
+    "original-title": [],
+    "link": [
+      {
+        "URL": "http:\/\/xplorestaging.ieee.org\/ielx2\/3304\/9926\/00470672.pdf?arnumber=470672",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2017,
+          3,
+          9
+        ]
+      ],
+      "date-time": "2017-03-09T00:04:33Z",
+      "timestamp": 1489017873000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "http:\/\/ieeexplore.ieee.org\/document\/470672\/"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          null
+        ]
+      ]
+    },
+    "references-count": 18,
+    "URL": "https:\/\/doi.org\/10.1109\/test.1993.470672",
+    "relation": {},
+    "subject": []
+  }
+}

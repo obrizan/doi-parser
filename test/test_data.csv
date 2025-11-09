@@ -1,2 +1,3 @@
-test_id,filename,citation
-proceeding_5_authors,proceeding_5_authors.json,"Hilton, M., Tunnell, T., Huang, K., Marinov, D. & Dig, D. ""Usage, costs, and benefits of continuous integration in open-source projects"". Proceedings of the 31st IEEE/ACM International Conference on Automated Software Engineering. 2016. p. 426-437. DOI: https://doi.org/10.1145/2970276.2970358"
+filename,citation
+proceeding_5_authors.json,"Hilton, M., Tunnell, T., Huang, K., Marinov, D. & Dig, D. ""Usage, costs, and benefits of continuous integration in open-source projects"". Proceedings of the 31st IEEE/ACM International Conference on Automated Software Engineering. 2016. p. 426-437. DOI: https://doi.org/10.1145/2970276.2970358"
+ieee_standard.json,"Piscataway, NJ, USA: IEEE"
